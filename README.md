@@ -1,22 +1,50 @@
-# Nawaf Almatrafi
+<h1 align="center">Nawaf Almatrafi</h1>
 
-Information Technology student at the Islamic University of Madinah, expected to graduate in 2027. I am preparing for cooperative training and focusing on cloud infrastructure, DevOps and cloud security.
+<p align="center">IT Student | Cloud &amp; DevSecOps</p>
 
-[LinkedIn](https://www.linkedin.com/in/nawaf-almatrafi-35737a411/) · [GitLab](https://gitlab.com/llNawaf)
+<p align="center">
+  <a href="https://www.linkedin.com/in/nawaf-almatrafi-35737a411/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyBmaWxsPSJ3aGl0ZSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgMjQgMjQiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI%2BPHRpdGxlPkxpbmtlZEluPC90aXRsZT48cGF0aCBkPSJNMjAuNDQ3IDIwLjQ1MmgtMy41NTR2LTUuNTY5YzAtMS4zMjgtLjAyNy0zLjAzNy0xLjg1Mi0zLjAzNy0xLjg1MyAwLTIuMTM2IDEuNDQ1LTIuMTM2IDIuOTM5djUuNjY3SDkuMzUxVjloMy40MTR2MS41NjFoLjA0NmMuNDc3LS45IDEuNjM3LTEuODUgMy4zNy0xLjg1IDMuNjAxIDAgNC4yNjcgMi4zNyA0LjI2NyA1LjQ1NXY2LjI4NnpNNS4zMzcgNy40MzNjLTEuMTQ0IDAtMi4wNjMtLjkyNi0yLjA2My0yLjA2NSAwLTEuMTM4LjkyLTIuMDYzIDIuMDYzLTIuMDYzIDEuMTQgMCAyLjA2NC45MjUgMi4wNjQgMi4wNjMgMCAxLjEzOS0uOTI1IDIuMDY1LTIuMDY0IDIuMDY1em0xLjc4MiAxMy4wMTlIMy41NTVWOWgzLjU2NHYxMS40NTJ6TTIyLjIyNSAwSDEuNzcxQy43OTIgMCAwIC43NzQgMCAxLjcyOXYyMC41NDJDMCAyMy4yMjcuNzkyIDI0IDEuNzcxIDI0aDIwLjQ1MUMyMy4yIDI0IDI0IDIzLjIyNyAyNCAyMi4yNzFWMS43MjlDMjQgLjc3NCAyMy4yIDAgMjIuMjIyIDBoLjAwM3oiLz48L3N2Zz4%3D" height="28" alt="LinkedIn"></a>
+  &nbsp;
+  <a href="https://gitlab.com/llNawaf"><img src="https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" height="28" alt="GitLab"></a>
+</p>
+
+## About
+
+I study Information Technology at the Islamic University of Madinah (expected graduation 2027) and I am preparing for cooperative training in cloud, DevOps and cloud security.
+
+What I can help a team with:
+
+- running applications in containers behind NGINX on Linux, including Docker networking and health checks
+- building GitLab CI/CD pipelines that test, scan and deploy
+- adding security checks to that path: dependency audits, secret scanning and access control
+- tracing a broken deployment to its cause and writing down the fix
 
 ## Selected work
 
-| Project | What it shows |
-| --- | --- |
-| [Hospital management DevSecOps lab](https://github.com/llNawaf/hospital-management-devsecops-lab) | Docker Compose, NGINX and GitLab CI/CD around a Laravel app, plus an access-control fix with tests. Fork of an existing application. |
-| [Node.js deployment lab](https://github.com/llNawaf/nodejs-deployment-lab) | Health checks, integration tests and a GitLab pipeline for a Node.js and MySQL API. Fork of a tutorial application. |
-| [CloudTrail attack classification](https://github.com/llNawaf/cloudtrail-attack-classification) | Classifying AWS CloudTrail events, and why good validation scores failed on unseen data. Team project. |
-| [Jurah](https://github.com/llNawaf/JurahProject) | Flutter and Supabase medication app with row level security tests. Team project, team leader. |
-| [StudyFlow](https://github.com/llNawaf/StudyFlow) | Study planner with Supabase authentication and per-user data isolation. |
+### [Hospital management DevSecOps lab](https://github.com/llNawaf/hospital-management-devsecops-lab)
 
-## Tools used in these projects
+Containerised an existing Laravel application, wrote its GitLab CI/CD pipeline, closed an access-control hole in the admin panel and upgraded it from Laravel 8 to 13. Fork of another author's application.<br>
+`Docker Compose` `NGINX` `GitLab CI/CD` `Laravel` `MySQL`
 
-Docker, NGINX, GitLab CI/CD, Python, PHP, JavaScript, Java, Dart, MySQL, PostgreSQL.
+### [Node.js deployment lab](https://github.com/llNawaf/nodejs-deployment-lab)
+
+A path from `git push` to a health-checked deployment on a self-hosted runner, with integration tests and fixes for unsafe updates and leaked error details. Fork of a tutorial application.<br>
+`Node.js` `MySQL` `Docker` `NGINX` `GitLab Runner`
+
+### [CloudTrail attack classification](https://github.com/llNawaf/cloudtrail-attack-classification)
+
+Classifies AWS CloudTrail events as attack or normal, and examines why good validation scores did not carry over to kinds of attack the model had not seen. Team project.<br>
+`Python` `scikit-learn` `AWS CloudTrail`
+
+### [Jurah](https://github.com/llNawaf/JurahProject)
+
+Medication management app with row level security policies and tests that run against a local database. Team project; I was team leader.<br>
+`Flutter` `Supabase` `PostgreSQL`
+
+### Smart IV bag monitoring
+
+Academic IoT prototype that reads a load cell and a drip sensor and shows bed status and alerts on a dashboard. Not a medical device. The repository is private for now.<br>
+`ESP32` `Arduino` `FastAPI` `React`
 
 ## Certifications
 

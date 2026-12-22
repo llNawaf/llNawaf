@@ -37,7 +37,11 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          cd dist
+          # The snk container writes dist/ as root, so publish from a copy the runner owns.
+          out="$RUNNER_TEMP/snake"
+          mkdir -p "$out"
+          cp dist/github-snake.svg dist/github-snake-dark.svg "$out/"
+          cd "$out"
           test -s github-snake.svg && test -s github-snake-dark.svg
           git init -q -b output
           git config user.name "github-actions[bot]"

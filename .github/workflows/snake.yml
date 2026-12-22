@@ -1,0 +1,50 @@
+# Draws the contribution snake from llNawaf's public contribution graph and
+# publishes the two SVGs (light and dark) to the `output` branch, which the
+# README embeds. Runs daily and on demand.
+name: Contribution snake
+
+on:
+  schedule:
+    - cron: "17 3 * * *" # every 24 hours (03:17 UTC)
+  workflow_dispatch:
+
+# Nothing by default; the job asks only for what it needs.
+permissions: {}
+
+concurrency:
+  group: contribution-snake
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write # push the generated SVGs to the output branch
+    steps:
+      # Platane/snk v3.5.0, pinned to its commit (the action itself pins its image by digest).
+      - name: Generate snake SVGs
+        uses: Platane/snk@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
+        with:
+          github_user_name: llNawaf
+          outputs: |
+            dist/github-snake.svg?palette=github-light&color_snake=#8250df
+            dist/github-snake-dark.svg?palette=github-dark&color_snake=#a371f7
+
+      # Plain git instead of a third-party deploy action: one dependency fewer.
+      - name: Publish to the output branch
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          cd dist
+          test -s github-snake.svg && test -s github-snake-dark.svg
+          git init -q -b output
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add github-snake.svg github-snake-dark.svg
+          git commit -q -m "Update contribution snake"
+          auth=$(printf 'x-access-token:%s' "$GITHUB_TOKEN" | base64 -w0)
+          echo "::add-mask::$auth"
+          git -c http.https://github.com/.extraheader="AUTHORIZATION: basic $auth" \
+            push --force "https://github.com/${GITHUB_REPOSITORY}.git" HEAD:output

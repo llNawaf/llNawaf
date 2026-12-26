@@ -1,6 +1,6 @@
 <h1 align="center">Nawaf Almatrafi</h1>
 
-<p align="center">IT Student · Cloud, DevSecOps &amp; Cybersecurity</p>
+<p align="center">IT Student · Cloud Security &amp; DevSecOps</p>
 
 <p align="center">
   <a href="https://nawafalmatrafi.vercel.app"><img src="https://img.shields.io/badge/Portfolio-2B4C4F?style=for-the-badge" height="28" alt="Portfolio"></a>
@@ -31,18 +31,13 @@ What I can help a team with:
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker&amp;theme=dark"><img src="https://skillicons.dev/icons?i=docker&amp;theme=light" width="48" height="48" alt="Docker" title="Docker"></picture>
 </p>
 
-<p><b>Cybersecurity</b><br><br>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/llNawaf/llNawaf/main/assets/icons/wireshark-dark.svg"><img src="https://raw.githubusercontent.com/llNawaf/llNawaf/main/assets/icons/wireshark-light.svg" width="48" height="48" alt="Wireshark" title="Wireshark"></picture>&nbsp;
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/llNawaf/llNawaf/main/assets/icons/burpsuite-dark.svg"><img src="https://raw.githubusercontent.com/llNawaf/llNawaf/main/assets/icons/burpsuite-light.svg" width="48" height="48" alt="Burp Suite" title="Burp Suite"></picture>&nbsp;
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/llNawaf/llNawaf/main/assets/icons/nmap-dark.svg"><img src="https://raw.githubusercontent.com/llNawaf/llNawaf/main/assets/icons/nmap-light.svg" width="48" height="48" alt="Nmap" title="Nmap"></picture>
-</p>
-
 <p><b>DevOps &amp; Automation</b><br><br>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git&amp;theme=dark"><img src="https://skillicons.dev/icons?i=git&amp;theme=light" width="48" height="48" alt="Git" title="Git"></picture>&nbsp;
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=github&amp;theme=dark"><img src="https://skillicons.dev/icons?i=github&amp;theme=light" width="48" height="48" alt="GitHub" title="GitHub"></picture>&nbsp;
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=gitlab&amp;theme=dark"><img src="https://skillicons.dev/icons?i=gitlab&amp;theme=light" width="48" height="48" alt="GitLab" title="GitLab"></picture>&nbsp;
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/llNawaf/llNawaf/main/assets/icons/cicd-dark.svg"><img src="https://raw.githubusercontent.com/llNawaf/llNawaf/main/assets/icons/cicd-light.svg" width="48" height="48" alt="CI/CD" title="CI/CD"></picture>&nbsp;
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=bash&amp;theme=dark"><img src="https://skillicons.dev/icons?i=bash&amp;theme=light" width="48" height="48" alt="Bash" title="Bash"></picture>
+<br><sub>Security checks in my GitLab pipelines: secret scanning with Gitleaks and dependency audits.</sub>
 </p>
 
 <p><b>Programming Languages</b><br><br>
@@ -62,17 +57,6 @@ What I can help a team with:
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=css&amp;theme=dark"><img src="https://skillicons.dev/icons?i=css&amp;theme=light" width="48" height="48" alt="CSS3" title="CSS3"></picture>
 </p>
 
-<p><b>Databases</b><br><br>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mysql&amp;theme=dark"><img src="https://skillicons.dev/icons?i=mysql&amp;theme=light" width="48" height="48" alt="MySQL" title="MySQL"></picture>&nbsp;
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgresql&amp;theme=dark"><img src="https://skillicons.dev/icons?i=postgresql&amp;theme=light" width="48" height="48" alt="PostgreSQL" title="PostgreSQL"></picture>&nbsp;
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=supabase&amp;theme=dark"><img src="https://skillicons.dev/icons?i=supabase&amp;theme=light" width="48" height="48" alt="Supabase" title="Supabase"></picture>
-</p>
-
-<p><b>Development Tools</b><br><br>
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=vscode&amp;theme=dark"><img src="https://skillicons.dev/icons?i=vscode&amp;theme=light" width="48" height="48" alt="Visual Studio Code" title="Visual Studio Code"></picture>&nbsp;
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=androidstudio&amp;theme=dark"><img src="https://skillicons.dev/icons?i=androidstudio&amp;theme=light" width="48" height="48" alt="Android Studio" title="Android Studio"></picture>&nbsp;
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/llNawaf/llNawaf/main/assets/icons/xcode-dark.svg"><img src="https://raw.githubusercontent.com/llNawaf/llNawaf/main/assets/icons/xcode-light.svg" width="48" height="48" alt="Xcode" title="Xcode"></picture>
-</p>
 <!-- skills:end -->
 
 ## Selected work
@@ -97,9 +81,9 @@ Classifies AWS CloudTrail events as attack or normal, and examines why good vali
 Medication management app with row level security policies and tests that run against a local database. Team project; I was team leader.<br>
 `Flutter` `Supabase` `PostgreSQL`
 
-### Smart IV bag monitoring
+### [Smart IV bag monitoring](https://github.com/llNawaf/smart-iv-monitor)
 
-Academic IoT prototype that reads a load cell and a drip sensor and shows bed status and alerts on a dashboard. Not a medical device. The repository is private for now.<br>
+Academic IoT prototype that reads a load cell and a drip sensor and shows bed status and alerts on a dashboard. Not a medical device.<br>
 `ESP32` `Arduino` `FastAPI` `React`
 
 ## Certifications
